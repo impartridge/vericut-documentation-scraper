@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+
+# Scraped content (too large for git)
+vericut_docs/
+vericut_pdfs/
+vericut_complete/
+vericut_browser_docs/
+vericut_final/
+test_scrape_output/
+
+# Progress files (personal)
+*_progress.json
+progress.json
+
+# Temporary files
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# Screenshots (optional, usually too large)
+screenshots/
+*.png
+*.jpg
+
+# Browser data
+ms-playwright/
